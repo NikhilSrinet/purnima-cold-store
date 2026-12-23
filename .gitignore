@@ -1,0 +1,17 @@
+.vercel/
+.env*
+node_modules/
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Unused starter template files
+/lib/
+/scss/
+/css/bootstrap.min.css
+/css/style.css
+/js/main.js
+/LICENSE.txt
+/READ-ME.txt

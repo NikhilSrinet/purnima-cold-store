@@ -1,0 +1,10 @@
+lib/
+scss/
+css/bootstrap.min.css
+css/style.css
+js/main.js
+LICENSE.txt
+READ-ME.txt
+README.md
+.env*
+node_modules/
