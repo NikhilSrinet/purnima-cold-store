@@ -31,7 +31,3 @@ To preview over HTTP with Python 3, run the following command from the project d
 ```sh
 python -m http.server 8000 --bind 127.0.0.1
 ```
-
-## Credits
-
-The original project used a template by [HTML Codex](https://htmlcodex.com/) and credited [Pragyavani LLP](https://www.pragyavani.com/). The current site uses custom HTML, CSS and JavaScript.
